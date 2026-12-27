@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-27T06:27:34+00:00",
+ "generated": "2026-12-27T13:55:07+00:00",
  "countries": [
   {
    "name": "Afghanistan",
@@ -18,7 +18,7 @@
    "flag": "🇦🇱",
    "file": "countries/albania.json",
    "channels": 29,
-   "working": 15
+   "working": 17
   },
   {
    "name": "Algeria",
@@ -63,7 +63,7 @@
    "flag": "🇦🇷",
    "file": "countries/argentina.json",
    "channels": 196,
-   "working": 123
+   "working": 127
   },
   {
    "name": "Armenia",
@@ -81,7 +81,7 @@
    "flag": "🇦🇼",
    "file": "countries/aruba.json",
    "channels": 11,
-   "working": 6
+   "working": 5
   },
   {
    "name": "Australia",
@@ -98,8 +98,8 @@
    "kind": "country",
    "flag": "🇦🇹",
    "file": "countries/austria.json",
-   "channels": 33,
-   "working": 26
+   "channels": 32,
+   "working": 25
   },
   {
    "name": "Azerbaijan",
@@ -108,7 +108,7 @@
    "flag": "🇦🇿",
    "file": "countries/azerbaijan.json",
    "channels": 23,
-   "working": 10
+   "working": 9
   },
   {
    "name": "Bahamas",
@@ -126,7 +126,7 @@
    "flag": "🇧🇭",
    "file": "countries/bahrain.json",
    "channels": 5,
-   "working": 5
+   "working": 3
   },
   {
    "name": "Bangladesh",
@@ -161,8 +161,8 @@
    "kind": "country",
    "flag": "🇧🇪",
    "file": "countries/belgium.json",
-   "channels": 40,
-   "working": 17
+   "channels": 38,
+   "working": 13
   },
   {
    "name": "Belize",
@@ -180,7 +180,7 @@
    "flag": "🇧🇯",
    "file": "countries/benin.json",
    "channels": 12,
-   "working": 9
+   "working": 7
   },
   {
    "name": "Bolivia",
@@ -189,7 +189,7 @@
    "flag": "🇧🇴",
    "file": "countries/bolivia.json",
    "channels": 82,
-   "working": 56
+   "working": 60
   },
   {
    "name": "Bonaire",
@@ -216,7 +216,7 @@
    "flag": "🇧🇷",
    "file": "countries/brazil.json",
    "channels": 236,
-   "working": 146
+   "working": 145
   },
   {
    "name": "British Virgin Islands",
@@ -243,7 +243,7 @@
    "flag": "🇧🇬",
    "file": "countries/bulgaria.json",
    "channels": 76,
-   "working": 70
+   "working": 68
   },
   {
    "name": "Burkina Faso",
@@ -270,7 +270,7 @@
    "flag": "🇰🇭",
    "file": "countries/cambodia.json",
    "channels": 25,
-   "working": 14
+   "working": 13
   },
   {
    "name": "Cameroon",
@@ -315,7 +315,7 @@
    "flag": "🇨🇱",
    "file": "countries/chile.json",
    "channels": 207,
-   "working": 167
+   "working": 166
   },
   {
    "name": "China",
@@ -333,7 +333,7 @@
    "flag": "🇨🇴",
    "file": "countries/colombia.json",
    "channels": 132,
-   "working": 106
+   "working": 107
   },
   {
    "name": "Costa Rica",
@@ -342,7 +342,7 @@
    "flag": "🇨🇷",
    "file": "countries/costa-rica.json",
    "channels": 66,
-   "working": 50
+   "working": 51
   },
   {
    "name": "Croatia",
@@ -378,7 +378,7 @@
    "flag": "🇨🇾",
    "file": "countries/cyprus.json",
    "channels": 20,
-   "working": 12
+   "working": 10
   },
   {
    "name": "Czech Republic",
@@ -387,7 +387,7 @@
    "flag": "🇨🇿",
    "file": "countries/czech-republic.json",
    "channels": 84,
-   "working": 80
+   "working": 81
   },
   {
    "name": "Democratic Republic of the Congo",
@@ -414,7 +414,7 @@
    "flag": "🇩🇴",
    "file": "countries/dominican-republic.json",
    "channels": 235,
-   "working": 205
+   "working": 211
   },
   {
    "name": "Ecuador",
@@ -423,7 +423,7 @@
    "flag": "🇪🇨",
    "file": "countries/ecuador.json",
    "channels": 81,
-   "working": 59
+   "working": 58
   },
   {
    "name": "Egypt",
@@ -432,7 +432,7 @@
    "flag": "🇪🇬",
    "file": "countries/egypt.json",
    "channels": 34,
-   "working": 30
+   "working": 29
   },
   {
    "name": "El Salvador",
@@ -441,7 +441,7 @@
    "flag": "🇸🇻",
    "file": "countries/el-salvador.json",
    "channels": 33,
-   "working": 19
+   "working": 20
   },
   {
    "name": "Equatorial Guinea",
@@ -503,8 +503,8 @@
    "kind": "country",
    "flag": "🇫🇷",
    "file": "countries/france.json",
-   "channels": 224,
-   "working": 190
+   "channels": 223,
+   "working": 189
   },
   {
    "name": "French Guiana",
@@ -531,7 +531,7 @@
    "flag": "🇬🇪",
    "file": "countries/georgia.json",
    "channels": 17,
-   "working": 10
+   "working": 9
   },
   {
    "name": "Germany",
@@ -540,7 +540,7 @@
    "flag": "🇩🇪",
    "file": "countries/germany.json",
    "channels": 367,
-   "working": 302
+   "working": 303
   },
   {
    "name": "Ghana",
@@ -549,7 +549,7 @@
    "flag": "🇬🇭",
    "file": "countries/ghana.json",
    "channels": 14,
-   "working": 6
+   "working": 7
   },
   {
    "name": "Greece",
@@ -558,7 +558,7 @@
    "flag": "🇬🇷",
    "file": "countries/greece.json",
    "channels": 91,
-   "working": 74
+   "working": 76
   },
   {
    "name": "Greenland",
@@ -621,7 +621,7 @@
    "flag": "🇭🇹",
    "file": "countries/haiti.json",
    "channels": 13,
-   "working": 7
+   "working": 6
   },
   {
    "name": "Honduras",
@@ -648,7 +648,7 @@
    "flag": "🇭🇺",
    "file": "countries/hungary.json",
    "channels": 176,
-   "working": 122
+   "working": 117
   },
   {
    "name": "Iceland",
@@ -666,7 +666,7 @@
    "flag": "🇮🇳",
    "file": "countries/india.json",
    "channels": 793,
-   "working": 710
+   "working": 707
   },
   {
    "name": "Indonesia",
@@ -675,7 +675,7 @@
    "flag": "🇮🇩",
    "file": "countries/indonesia.json",
    "channels": 132,
-   "working": 57
+   "working": 58
   },
   {
    "name": "Iran",
@@ -693,7 +693,7 @@
    "flag": "🇮🇶",
    "file": "countries/iraq.json",
    "channels": 64,
-   "working": 45
+   "working": 43
   },
   {
    "name": "Ireland",
@@ -711,7 +711,7 @@
    "flag": "🇮🇱",
    "file": "countries/israel.json",
    "channels": 76,
-   "working": 74
+   "working": 75
   },
   {
    "name": "Italy",
@@ -774,7 +774,7 @@
    "flag": "🇰🇪",
    "file": "countries/kenya.json",
    "channels": 41,
-   "working": 7
+   "working": 8
   },
   {
    "name": "Kosovo",
@@ -846,7 +846,7 @@
    "flag": "🇱🇹",
    "file": "countries/lithuania.json",
    "channels": 18,
-   "working": 10
+   "working": 7
   },
   {
    "name": "Luxembourg",
@@ -882,7 +882,7 @@
    "flag": "🇲🇾",
    "file": "countries/malaysia.json",
    "channels": 7,
-   "working": 6
+   "working": 7
   },
   {
    "name": "Maldives",
@@ -935,8 +935,8 @@
    "kind": "country",
    "flag": "🇲🇽",
    "file": "countries/mexico.json",
-   "channels": 185,
-   "working": 105
+   "channels": 183,
+   "working": 107
   },
   {
    "name": "Moldova",
@@ -1043,7 +1043,7 @@
    "kind": "country",
    "flag": "🇳🇿",
    "file": "countries/new-zealand.json",
-   "channels": 11,
+   "channels": 16,
    "working": 6
   },
   {
@@ -1071,7 +1071,7 @@
    "flag": "🇳🇬",
    "file": "countries/nigeria.json",
    "channels": 59,
-   "working": 32
+   "working": 31
   },
   {
    "name": "North Korea",
@@ -1115,8 +1115,8 @@
    "kind": "country",
    "flag": "🇵🇰",
    "file": "countries/pakistan.json",
-   "channels": 92,
-   "working": 30
+   "channels": 60,
+   "working": 35
   },
   {
    "name": "Palestine",
@@ -1125,7 +1125,7 @@
    "flag": "🇵🇸",
    "file": "countries/palestine.json",
    "channels": 21,
-   "working": 18
+   "working": 17
   },
   {
    "name": "Panama",
@@ -1134,7 +1134,7 @@
    "flag": "🇵🇦",
    "file": "countries/panama.json",
    "channels": 23,
-   "working": 15
+   "working": 16
   },
   {
    "name": "Papua New Guinea",
@@ -1161,7 +1161,7 @@
    "flag": "🇵🇪",
    "file": "countries/peru.json",
    "channels": 183,
-   "working": 125
+   "working": 129
   },
   {
    "name": "Philippines",
@@ -1179,7 +1179,7 @@
    "flag": "🇵🇱",
    "file": "countries/poland.json",
    "channels": 155,
-   "working": 86
+   "working": 89
   },
   {
    "name": "Portugal",
@@ -1187,8 +1187,8 @@
    "kind": "country",
    "flag": "🇵🇹",
    "file": "countries/portugal.json",
-   "channels": 51,
-   "working": 34
+   "channels": 44,
+   "working": 35
   },
   {
    "name": "Puerto Rico",
@@ -1223,8 +1223,8 @@
    "kind": "country",
    "flag": "🇷🇴",
    "file": "countries/romania.json",
-   "channels": 208,
-   "working": 195
+   "channels": 209,
+   "working": 194
   },
   {
    "name": "Russia",
@@ -1233,7 +1233,7 @@
    "flag": "🇷🇺",
    "file": "countries/russia.json",
    "channels": 431,
-   "working": 260
+   "working": 258
   },
   {
    "name": "Rwanda",
@@ -1242,7 +1242,7 @@
    "flag": "🇷🇼",
    "file": "countries/rwanda.json",
    "channels": 7,
-   "working": 6
+   "working": 7
   },
   {
    "name": "Saint Kitts and Nevis",
@@ -1314,7 +1314,7 @@
    "flag": "🇷🇸",
    "file": "countries/serbia.json",
    "channels": 37,
-   "working": 31
+   "working": 32
   },
   {
    "name": "Sierra Leone",
@@ -1386,7 +1386,7 @@
    "flag": "🇰🇷",
    "file": "countries/south-korea.json",
    "channels": 80,
-   "working": 49
+   "working": 50
   },
   {
    "name": "South Sudan",
@@ -1404,7 +1404,7 @@
    "flag": "🇪🇸",
    "file": "countries/spain.json",
    "channels": 280,
-   "working": 218
+   "working": 215
   },
   {
    "name": "Sri Lanka",
@@ -1413,7 +1413,7 @@
    "flag": "🇱🇰",
    "file": "countries/sri-lanka.json",
    "channels": 19,
-   "working": 7
+   "working": 6
   },
   {
    "name": "Sudan",
@@ -1448,8 +1448,8 @@
    "kind": "country",
    "flag": "🇨🇭",
    "file": "countries/switzerland.json",
-   "channels": 38,
-   "working": 26
+   "channels": 37,
+   "working": 25
   },
   {
    "name": "Syria",
@@ -1494,7 +1494,7 @@
    "flag": "🇹🇭",
    "file": "countries/thailand.json",
    "channels": 69,
-   "working": 51
+   "working": 50
   },
   {
    "name": "Togo",
@@ -1529,8 +1529,8 @@
    "kind": "country",
    "flag": "🇹🇷",
    "file": "countries/turkiye.json",
-   "channels": 168,
-   "working": 144
+   "channels": 169,
+   "working": 149
   },
   {
    "name": "Turkmenistan",
@@ -1557,7 +1557,7 @@
    "flag": "🇦🇪",
    "file": "countries/uae.json",
    "channels": 75,
-   "working": 56
+   "working": 54
   },
   {
    "name": "Uganda",
@@ -1566,7 +1566,7 @@
    "flag": "🇺🇬",
    "file": "countries/uganda.json",
    "channels": 27,
-   "working": 13
+   "working": 16
   },
   {
    "name": "Ukraine",
@@ -1575,7 +1575,7 @@
    "flag": "🇺🇦",
    "file": "countries/ukraine.json",
    "channels": 150,
-   "working": 83
+   "working": 82
   },
   {
    "name": "United Kingdom",
@@ -1583,8 +1583,8 @@
    "kind": "country",
    "flag": "🇬🇧",
    "file": "countries/united-kingdom.json",
-   "channels": 216,
-   "working": 165
+   "channels": 215,
+   "working": 164
   },
   {
    "name": "Uruguay",
@@ -1593,7 +1593,7 @@
    "flag": "🇺🇾",
    "file": "countries/uruguay.json",
    "channels": 12,
-   "working": 9
+   "working": 10
   },
   {
    "name": "USA",
@@ -1601,8 +1601,8 @@
    "kind": "country",
    "flag": "🇺🇸",
    "file": "countries/usa.json",
-   "channels": 1666,
-   "working": 1465
+   "channels": 1665,
+   "working": 1464
   },
   {
    "name": "Uzbekistan",
@@ -1628,8 +1628,8 @@
    "kind": "country",
    "flag": "🇻🇪",
    "file": "countries/venezuela.json",
-   "channels": 81,
-   "working": 55
+   "channels": 80,
+   "working": 58
   },
   {
    "name": "Vietnam",
@@ -1638,7 +1638,7 @@
    "flag": "🇻🇳",
    "file": "countries/vietnam.json",
    "channels": 102,
-   "working": 57
+   "working": 41
   },
   {
    "name": "Western Sahara",
@@ -1656,7 +1656,7 @@
    "flag": "🇾🇪",
    "file": "countries/yemen.json",
    "channels": 8,
-   "working": 7
+   "working": 8
   },
   {
    "name": "Zimbabwe",
@@ -1700,13 +1700,13 @@
    "key": "arabic",
    "title": "Arabic",
    "file": "rows/arabic.json",
-   "channels": 374
+   "channels": 367
   },
   {
    "key": "movies",
    "title": "Movies",
    "file": "rows/movies.json",
-   "channels": 521
+   "channels": 518
   }
  ]
 }
